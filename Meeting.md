@@ -1,36 +1,8 @@
-Group 1
+## 9/5/2022 7:00 p.m.
 
-## 9/5/2022 Meeting
+The team discussed the SRS sheet as well as the language and frameworks we will use for the project. The team also figured out how to use Github and set up the repository for the project. Edited the readme to include member and project information.
 
-### Opening: 
+## 9/14/2022 5:00 p.m.
 
-•	Meeting was called to order at 7:00 PM over Discord by Keith Olszewski
+The team decided on the name Bicker for our website. Team Bicker further discussed and finished the SRS document. The team discussed and decided on roles for each member for the project and talked about the final submission of materials for Sprint 1.
 
-### Present: 
-
-•	Keith Olszewski
-
-•	Harish Balamurugan
-
-•	Leif Orth
-
-•	Darcie Dalafave
-
-### Absent: 
-None
-
-### New business:
-
-•	Discuss and work on the SRS sheet.
-
-•	Determine what the System Features will be.
-
-•       Figure out how to correctly operate GitHub
-
-•	Assign tasks for team members to complete in the GitHub repo.
-
-•	Determine further meeting times and availability.
-
-### Adjournment:
-
-•	Keith Olszewski adjourned the meeting at 7:43 PM
