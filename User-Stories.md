@@ -35,7 +35,7 @@ As a user I want to be able to search for my friends.
 
 ### Priority: Medium
 ### Risk:
-### Additional Feature
+### Core Feature
 ### Story Points:
 
 
