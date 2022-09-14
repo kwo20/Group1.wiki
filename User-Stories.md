@@ -1,4 +1,4 @@
-## **User Story 1**  
+## **User Story 1: Create account**  
 As a user I want to be able create an account on the website.
 
 ### Priority: High
@@ -6,7 +6,7 @@ As a user I want to be able create an account on the website.
 ### Core Feature
 ### Story Points: 5
 
-## **User Story 2**
+## **User Story 2: Post**
 As a user I want to be able to post a status on my timeline that my friends can see.
 
 ### Priority: High
@@ -14,7 +14,7 @@ As a user I want to be able to post a status on my timeline that my friends can 
 ### Core Feature
 ### Story Points: 5
 
-## **User Story 3**
+## **User Story 3: Add Friend**
 As a user I want to be able to add friends.
 
 ### Priority: Medium
@@ -22,7 +22,7 @@ As a user I want to be able to add friends.
 ### Core Feature
 ### Story Points: 2
 
-## **User Story 4**
+## **User Story 4: Interact with Posts**
 As a user I want to be able to view and interact with my friends posts.
 
 ### Priority: Medium
@@ -30,7 +30,7 @@ As a user I want to be able to view and interact with my friends posts.
 ### Core Feature
 ### Story Points: 5
 
-## **User Story 5**
+## **User Story 5: Search for Friend**
 As a user I want to be able to search for my friends.
 
 ### Priority: Medium
@@ -38,7 +38,7 @@ As a user I want to be able to search for my friends.
 ### Core Feature
 ### Story Points: 2
 
-## **User Story 6**
+## **User Story 6: Edit Post**
 As a user I want to be able to edit or delete my post .
 
 ### Priority: Medium
