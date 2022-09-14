@@ -10,32 +10,40 @@ As a user I want to be able create an account on the website.
 As a user I want to be able to post a status on my timeline that my friends can see.
 
 ### Priority: High
-### Risk: 
+### Risk: High
 ### Core Feature
-### Story Points: 
+### Story Points: 5
 
 ## **User Story 3**
 As a user I want to be able to add friends.
 
-### Priority: High
-### Risk:
+### Priority: Medium
+### Risk: Low
 ### Core Feature
-### Story Points:
+### Story Points: 2
 
 ## **User Story 4**
 As a user I want to be able to view and interact with my friends posts.
 
-### Priority: High
-### Risk:
+### Priority: Medium
+### Risk: High
 ### Core Feature
-### Story Points:
+### Story Points: 5
 
 ## **User Story 5**
 As a user I want to be able to search for my friends.
 
 ### Priority: Medium
-### Risk:
+### Risk: Low
 ### Core Feature
-### Story Points:
+### Story Points: 2
+
+## **User Story 6**
+As a user I want to be able to edit or delete my post .
+
+### Priority: Medium
+### Risk: Low
+### Core Feature
+### Story Points: 3
 
 
