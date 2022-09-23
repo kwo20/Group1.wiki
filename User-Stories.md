@@ -30,7 +30,7 @@ As a user I want to be able to view and interact with my friends posts. While I'
 ### Core Feature
 ### Story Points: 5
 
-## **User Story 5: Search for Friend**
+## **User Story 5: Search for Friend (Substory of 3)**
 As a user I want to be able to search for my friends.
 
 ### Priority: Medium
@@ -39,7 +39,7 @@ As a user I want to be able to search for my friends.
 ### Story Points: 2
 
 ## **User Story 6: Edit Post**
-As a user I want to be able to edit or delete my post .
+As a user I want to be able to edit or delete my post . When I am logged into my account, if I click on one of my posts I can see a two options, I can either edit my post or delete my post. If I click edit, I will see the previous information I filled in and be prompted to change that information to my liking. If I click delete post, the post will be deleted.
 
 ### Priority: Medium
 ### Risk: Low
