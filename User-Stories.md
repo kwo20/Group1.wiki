@@ -1,5 +1,5 @@
 ## **User Story 1: Create account**  
-As a user I want to be able to go to the website where I will be prompted to either log in or create an account with the website. After I create an account I will then be prompted to log in with my newly created accoutn
+As a user I want to be able to go to the website where I will be prompted to either log in or create an account with the website. After I create an account, I will then be prompted to log in with my newly created account
 
 ### Priority: High
 ### Risk: High
