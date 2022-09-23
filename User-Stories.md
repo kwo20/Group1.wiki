@@ -7,7 +7,7 @@ As a user I want to be able to go to the website where I will be prompted to eit
 ### Story Points: 5
 
 ## **User Story 2: Post**
-As a user I want to be able to post a status on my timeline that my friends can see.
+After I sign in with my account, I would like to see a button called create post. After I click on the button, I will be prompted to enter all the information for that post. Then I will click post and the post will be placed on my timeline so that my friends can see.
 
 ### Priority: High
 ### Risk: High
