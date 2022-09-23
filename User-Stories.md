@@ -15,7 +15,7 @@ After I sign in with my account, I would like to see a button called create post
 ### Story Points: 5
 
 ## **User Story 3: Add Friend**
-As a user I want to be able to add friends.
+As a user I want to be able to add friends. I imagine I would log into the website, where then somewhere on the screen I would see some symbol or button denoting a friends list. At the top of the list I would click on an add friend button. Then I would be prompted to enter my friends name. Then I would click send and my friend would be added to my friends list.
 
 ### Priority: Medium
 ### Risk: Low
@@ -23,7 +23,7 @@ As a user I want to be able to add friends.
 ### Story Points: 2
 
 ## **User Story 4: Interact with Posts**
-As a user I want to be able to view and interact with my friends posts.
+As a user I want to be able to view and interact with my friends posts. While I'm logged in and on the home page, I expect to see several buttons to interact with my friends post such as a like button or a comment button. If I click on the like button my the post will have a number appear showing how many likes it has. If I click on the comment button I will be prompted to write a message that will appear beneath their post.
 
 ### Priority: Medium
 ### Risk: High
