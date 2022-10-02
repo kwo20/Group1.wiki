@@ -6,6 +6,14 @@ The team discussed the SRS sheet as well as the language and frameworks we will 
 
 The team decided on the name Bicker for our website. Team Bicker further discussed and finished the SRS document. The team discussed and decided on roles for each member for the project and talked about the final submission of materials for Sprint 1.
 
+## 9/23/2022 6:00 p.m.
+
+The team discussed the current login system, further elaborated on the User Stories, and determined what needed to be done by October 3rd for our first demonstration.
+
 ## 9/30/2022 1:00 p.m.
 
 The front-end team (Harish and Leif) met to discuss what to do for the front-end aspect of the project. The team worked on it, discussing how to get a functional login and homepage.
+
+##10/2/2022 1:00 p.m.
+
+The team met to discuss and finalize the website for the first demonstration on October 3rd. After that the team discussed the functionalities that needed to get implemented by the end of sprint 2 and divided up the remaining tasks.
