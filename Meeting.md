@@ -14,6 +14,6 @@ The team discussed the current login system, further elaborated on the User Stor
 
 The front-end team (Harish and Leif) met to discuss what to do for the front-end aspect of the project. The team worked on it, discussing how to get a functional login and homepage.
 
-##10/2/2022 1:00 p.m.
+## 10/2/2022 1:00 p.m.
 
 The team met to discuss and finalize the website for the first demonstration on October 3rd. After that the team discussed the functionalities that needed to get implemented by the end of sprint 2 and divided up the remaining tasks.
