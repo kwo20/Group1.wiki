@@ -1,21 +1,16 @@
 This page is dedicated to containing our diagrams for our user stories.
 
 # Class diagrams
-## User story 1: Create Account
+## User
+![userclass](https://user-images.githubusercontent.com/89323338/194669163-109d8fe6-e715-4f46-9fe4-567f8083e307.png)
 
-## User story 2: Creating a Post
-
-## User story 3: Adding a Friend
-
-## User story 4:Interacting with Posts
-
-## User story 5: Searching for Friends
-
-## User story 6:Editing a Post
-
+## Post
+![postclass](https://user-images.githubusercontent.com/89323338/194669171-163b4740-e864-4e4a-96e7-696b83afb359.png)
 
 # Sequence Diagrams
 ## User story 1: Create Account
+![createaccount](https://user-images.githubusercontent.com/89323338/194668977-9617723f-94f3-49bc-884c-eb27850b791d.png)
+![login](https://user-images.githubusercontent.com/89323338/194668991-ec23b831-ae46-4c07-8323-4d901fe33885.png)
 
 ## User story 2: Creating a Post
 ![userstory2 sequence](https://user-images.githubusercontent.com/103275687/194656904-3c055e16-4c44-411b-b033-7f4f1ae9bdf7.png)
