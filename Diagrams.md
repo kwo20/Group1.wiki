@@ -9,7 +9,12 @@ This page is dedicated to containing our diagrams for our user stories.
 
 # Sequence Diagrams
 ## User story 1: Create Account
+This is creating an account.
+
 ![createaccount](https://user-images.githubusercontent.com/89323338/194668977-9617723f-94f3-49bc-884c-eb27850b791d.png)
+
+This is logging in.
+
 ![login](https://user-images.githubusercontent.com/89323338/194668991-ec23b831-ae46-4c07-8323-4d901fe33885.png)
 
 ## User story 2: Creating a Post
@@ -26,6 +31,11 @@ This is commenting on a post.
 This is liking a post.
 
 ![userstory4 sequence](https://user-images.githubusercontent.com/103275687/194657957-25de68b7-b5b5-4478-87a5-0a40d854890f.png)
+
+This is sharing a post.
+
+![userstory4 share sequence](https://user-images.githubusercontent.com/103275687/194669608-d201e4f2-8b23-4b8f-ba83-81bca4e2cc52.png)
+
 
 ## User story 5: Searching for Friends
 ![userstory5 sequence](https://user-images.githubusercontent.com/103275687/194655785-386968a9-59fa-4efa-b4f8-2c5a77c75700.png)
