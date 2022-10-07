@@ -53,7 +53,7 @@ Task Breakdown:
 3. When the button is clicked have this information be adding to the user's following list.
 
 ## **User Story 4: Interact with Posts**
-As a user I want to be able to view and interact with my friends posts. While I'm logged in and on the home page, I expect to see several buttons to interact with my friends post such as a like button or a comment button. If I click on the like button my the post will have a number appear showing how many likes it has. If I click on the comment button I will be prompted to write a message that will appear beneath their post.
+As a user I want to be able to view and interact with my friends posts. While I'm logged in and on the home page, I expect to see several buttons to interact with my friends post such as a like button, a comment button, or a share button. If I click on the like button the post will have a number appear showing how many likes it has. If I click on the comment button I will be prompted to write a message that will appear beneath their post. Lastly, if I click on the share button, the post will be put on my friends' timelines.
 
 ### Priority: Medium
 ### Risk: High
