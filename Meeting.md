@@ -17,3 +17,7 @@ The front-end team (Harish and Leif) met to discuss what to do for the front-end
 ## 10/2/2022 1:00 p.m.
 
 The team met to discuss and finalize the website for the first demonstration on October 3rd. After that the team discussed the functionalities that needed to get implemented by the end of sprint 2 and divided up the remaining tasks.
+
+## 10/7/2022 3:30 p.m.
+
+The team met to discuss where our project currently was and what had to be finished for Sprint 2. Then, the team worked to complete the remaining issues for Sprint 2 and get the GitHub page in order.
