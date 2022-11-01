@@ -19,7 +19,7 @@ Task Breakdown:
 5. Compare against the database to either login the user or not.
 
 ## **User Story 2: Post**
-After I sign in with my account, I would like to see a button called create post. After I click on the button, I will be prompted to enter all the information for that post. Then I will click post and the post will be placed on my timeline so that my friends can see.
+After I sign in with my account, I would like to see a text box where I will create my post. Inside of the box, I will be prompted to enter all the information for that post. Then I will click submit and the post will be placed on my timeline so that my friends can see.
 
 ### Priority: High
 ### Risk: High
