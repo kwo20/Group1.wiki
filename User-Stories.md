@@ -37,7 +37,7 @@ Task Breakdown:
 4. Create a way to show user's post on their timeline in chronological order.
 
 ## **User Story 3: Add Friend**
-As a user I want to be able to add friends. After getting to my friend's page I would see a button to follow them. Then I would click the button and my friend would be added to my following list.
+As a user I want to be able to add friends. After getting to my friend's page I would see a button to follow them. Then I would click the button and my friend would receive a request. If they accept they will be added to my friend's list.
 
 ### Priority: Medium
 ### Risk: Low
@@ -48,12 +48,16 @@ Task Breakdown:
 
 1. Implement a way in the database to store which people someone is following.
 
-2. Create a button on a user's page that will allow other users to follow them.
+2. Create a button on a user's page that will allow other users to send the user a friend request.
 
-3. When the button is clicked have this information be adding to the user's following list.
+3. Create a page that will show who has sent friend requests along with an accept and deny button.
+
+4. If accept, add the user to the other user's friend list.
+
+5. If deny, remove the friend request without making the two users friends
 
 ## **User Story 4: Interact with Posts**
-As a user I want to be able to view and interact with my friends posts. While I'm logged in and on the home page, I expect to see several buttons to interact with my friends post such as a like button, a comment button, or a share button. If I click on the like button the post will have a number appear showing how many likes it has. If I click on the comment button I will be prompted to write a message that will appear beneath their post. Lastly, if I click on the share button, the post will be put on my friends' timelines.
+As a user I want to be able to view and interact with my friends posts. While I'm logged in and on the my page or my friend's page, I expect to see several buttons to interact with my posts such as a like button, a comment button, or a share button. If I click on the like button the post will have a number appear showing how many likes it has. If I click on the comment button I will be prompted to write a message that will appear beneath their post. Lastly, if I click on the share button, the post will be put on my timeline.
 
 ### Priority: Medium
 ### Risk: High
@@ -103,7 +107,7 @@ As a user I want to be able to edit or delete my post . When I am logged into my
 
 ### Priority: Medium
 ### Risk: Low
-### Core Feature
+### Not Implemented
 ### Story Points: 3
 
 Task Breakdown:
