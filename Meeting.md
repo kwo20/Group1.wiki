@@ -34,6 +34,6 @@ Every team member met and said how their were progressing on their assigned issu
 
 The team met and discussed current progress on requirements and user stories. The team determined that the requirements were met, but the website needed better navigation so that it flowed well. The team also discussed what needed to get done for the final demo.
 
-## 11/2/2022 4:45
+## 11/2/2022 4:45 p.m.
 
 The team met to record the final demo video and to get all of the documentation up to date on the Github page. The team worked to complete the software test plan document as well as the unit tests for each requirement.
