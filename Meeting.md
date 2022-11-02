@@ -21,3 +21,19 @@ The team met to discuss and finalize the website for the first demonstration on 
 ## 10/7/2022 3:30 p.m.
 
 The team met to discuss where our project currently was and what had to be finished for Sprint 2. Then, the team worked to complete the remaining issues for Sprint 2 and get the GitHub page in order.
+
+## 10/13/2022 4:30 p.m.
+
+The team met and discussed who will be handling which requirements of Sprint 3. The team also discussed how tests will be handled and our plan for front-end design.
+
+## 10/19/2022 4:30 p.m.
+
+Every team member met and said how their were progressing on their assigned issues and tests. We decided on changing the color scheme of our website. The team also decided to use CircleCI as our CI service with pytest.
+
+## 10/26/2022 4:45 p.m.
+
+The team met and discussed current progress on requirements and user stories. The team determined that the requirements were met, but the website needed better navigation so that it flowed well. The team also discussed what needed to get done for the final demo.
+
+## 11/2/2022 4:45
+
+The team met to record the final demo video and to get all of the documentation up to date on the Github page. The team worked to complete the software test plan document as well as the unit tests for each requirement.
