@@ -18,6 +18,18 @@ Task Breakdown:
 
 5. Compare against the database to either login the user or not.
 
+Acceptance Testing:
+
+1. Press button on login page that says "Create Account"
+
+2. Input username and password into their respective text boxes.
+
+3. Press button on create account page that says "Create Account"
+
+4. Input newly created information into their respective username and password boxes.
+
+5. Press button that says "Login"
+
 ## **User Story 2: Post**
 After I sign in with my account, I would like to see a text box where I will create my post. Inside of the box, I will be prompted to enter all the information for that post. Then I will click submit and the post will be placed on my timeline so that my friends can see.
 
@@ -35,6 +47,16 @@ Task Breakdown:
 3. Store this information into the posts table in the database.
 
 4. Create a way to show user's post on their timeline in chronological order.
+
+Acceptance Testing:
+
+1. Click on text box that says "What's on your mind, 'user'?"
+
+2. Input the information that you want to post to your timeline.
+
+3. Press button that says "Post".
+
+4. See post on timeline.
 
 ## **User Story 3: Add Friend**
 As a user I want to be able to add friends. After getting to my friend's page I would see a button to follow them. Then I would click the button and my friend would receive a request. If they accept they will be added to my friend's list.
@@ -55,6 +77,23 @@ Task Breakdown:
 4. If accept, add the user to the other user's friend list.
 
 5. If deny, remove the friend request without making the two users friends
+
+Acceptance Testing:
+
+(User 1)
+1. Navigate to intended friend's frontpage.
+
+2. Press the button that says "Friend 'user'"
+
+(User 2)
+3. Navigate to friend/friend request page by pressing button on your frontpage that says "Friends".
+
+4. Press either the button that say "Accept" or "Deny" friend based on your choice.
+
+(User 1)
+5. (If accept) Can now see friend's posts on timeline.
+
+6. (If deny) Cannot see intended friend's posts on timeline, but can send another request.
 
 ## **User Story 4: Interact with Posts**
 As a user I want to be able to view and interact with my friends posts. While I'm logged in and on the my page or my friend's page, I expect to see several buttons to interact with my posts such as a like button, a comment button, or a share button. If I click on the like button the post will have a number appear showing how many likes it has. If I click on the comment button I will be prompted to write a message that will appear beneath their post. Lastly, if I click on the share button, the post will be put on my timeline.
@@ -82,7 +121,19 @@ Task Breakdown:
 
 8. Display comments under the post it is made for.
 
+Acceptance Testing:
 
+1. Press button that says "Like" under the desired post.
+
+2. See the like number increment by 1.
+
+3. Press the button that says "Share" under the desired post.
+
+4. See the shared post on your own timeline.
+
+5. Type comment into the "COMMENT" text box under desired post.
+
+6. See comment under the desired post.
 
 ## **User Story 5: Search for Friend**
 As a user I want to be able to search for my friends.
@@ -102,24 +153,13 @@ Task Breakdown:
 
 4. Create a display to show the results to the user.
 
-## **User Story 6: Edit Post**
-As a user I want to be able to edit or delete my post . When I am logged into my account, if I click on one of my posts I can see a two options, I can either edit my post or delete my post. If I click edit, I will see the previous information I filled in and be prompted to change that information to my liking. If I click delete post, the post will be deleted.
+Acceptance Testing:
 
-### Priority: Medium
-### Risk: Low
-### Not Implemented
-### Story Points: 3
+1. Press the text box that says "Search for user here".
 
-Task Breakdown:
+2. Put the username of the user you would like to find.
 
-1. Create a delete and edit button on the webpage.
+3. Press the button that says "Search".
 
-2. Remove the post from the database when the delete button is pressed.
-
-3. Prompt the user for edits to their post when the post button is pressed.
-
-4. Update the database with the edited post.
-
-5. Display the edited post on the page.
-
+4. See the timeline/frontpage of the user that was searched.
 
