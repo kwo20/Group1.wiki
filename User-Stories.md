@@ -135,13 +135,13 @@ Acceptance Testing:
 
 6. See comment under the desired post.
 
-## **User Story 5: Search for Friend**
-As a user I want to be able to search for my friends.
+## **User Story 5: Search**
+As a user I want to be able to search for my friends and posts
 
 ### Priority: Medium
 ### Risk: Low
 ### Core Feature
-### Story Points: 2
+### Story Points: 4
 
 Task Breakdown:
 
@@ -149,7 +149,7 @@ Task Breakdown:
 
 2. Prompt a user for input in the search bar.
 
-3. Query the database for all users with similar names to the inputted search.
+3. Query the database for all users and posts with similar names/content to the inputted search.
 
 4. Create a display to show the results to the user.
 
@@ -157,9 +157,13 @@ Acceptance Testing:
 
 1. Press the text box that says "Search for user here".
 
-2. Put the username of the user you would like to find.
+2. Put the name/content of the user/post you would like to find.
 
 3. Press the button that says "Search".
 
-4. See the timeline/frontpage of the user that was searched.
+4. See the search options on a page.
+
+5. Select the user whose page you want to go to.
+
+6. See the timeline of the selected user.
 
