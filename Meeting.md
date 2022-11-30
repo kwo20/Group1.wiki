@@ -36,4 +36,8 @@ The team met and discussed current progress on requirements and user stories. Th
 
 ## 11/2/2022 4:45 p.m.
 
-The team met to record the final demo video and to get all of the documentation up to date on the Github page. The team worked to complete the software test plan document as well as the unit tests for each requirement.
+The team met to record the final demo video and to get all of the documentation up to date on the GitHub page. The team worked to complete the software test plan document as well as the unit tests for each requirement.
+
+## 11/30/2022 4:00 p.m.
+
+The team met to finalize the Project Name Release document, as well as to finish up any GitHub-related issues that have persisted. 
