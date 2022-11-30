@@ -167,3 +167,37 @@ Acceptance Testing:
 
 6. See the timeline of the selected user.
 
+## **User Story 6: Profile page**  
+As a user I want to be able to go to have a profile page that I can edit to show my name and bio. I also want to be able to view other users' profile pages.
+
+### Priority: High
+### Risk: Low
+### Core Feature
+### Story Points: 5
+
+Task Breakdown:
+
+1. Create a page that can display user information.
+
+2. Add a button from a user's timeline that will go to the page.
+
+3. Create an edit page where a user can edit their information.
+
+4. Check if name is correct format.
+
+5. Change corresponding information in the database.
+
+Acceptance Testing:
+
+1. Go to your timeline.
+
+2. Press the button named, "(user)'s Profile".
+
+3. Press the button named, "Edit".
+
+4. Input new name/bio into their respective boxes and hit submit.
+
+5. Press the return to profile page button.
+
+6. See updated information on the profile page.
+
