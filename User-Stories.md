@@ -64,7 +64,7 @@ As a user I want to be able to add friends. After getting to my friend's page I 
 ### Priority: Medium
 ### Risk: Low
 ### Core Feature
-### Story Points: 2
+### Story Points: 4
 
 Task Breakdown:
 
