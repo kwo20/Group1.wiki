@@ -1,6 +1,6 @@
 ## 9/5/2022 7:00 p.m.
 
-The team discussed the SRS sheet as well as the language and frameworks we will use for the project. The team also figured out how to use Github and set up the repository for the project. Edited the readme to include member and project information.
+The team discussed the SRS sheet as well as the language and frameworks we will use for the project. The team also figured out how to use GitHub and set up the repository for the project. Edited the readme to include member and project information.
 
 ## 9/14/2022 5:00 p.m.
 
@@ -16,7 +16,7 @@ The front-end team (Harish and Leif) met to discuss what to do for the front-end
 
 ## 10/2/2022 1:00 p.m.
 
-The team met to discuss and finalize the website for the first demonstration on October 3rd. After that the team discussed the functionalities that needed to get implemented by the end of sprint 2 and divided up the remaining tasks.
+The team met to discuss and finalize the website for the first demonstration on October 3rd. After that, the team discussed the functionalities that needed to get implemented by the end of sprint 2 and divided up the remaining tasks.
 
 ## 10/7/2022 3:30 p.m.
 
@@ -28,7 +28,7 @@ The team met and discussed who will be handling which requirements of Sprint 3. 
 
 ## 10/19/2022 4:30 p.m.
 
-Every team member met and said how their were progressing on their assigned issues and tests. We decided on changing the color scheme of our website. The team also decided to use CircleCI as our CI service with pytest.
+Every team member met and said how they were progressing on their assigned issues and tests. We decided on changing the color scheme of our website. The team also decided to use CircleCI as our CI service with pytest.
 
 ## 10/26/2022 4:45 p.m.
 
@@ -37,6 +37,10 @@ The team met and discussed current progress on requirements and user stories. Th
 ## 11/2/2022 4:45 p.m.
 
 The team met to record the final demo video and to get all of the documentation up to date on the GitHub page. The team worked to complete the software test plan document as well as the unit tests for each requirement.
+
+## 11/22/2022 11:00 a.m.
+
+The team met to begin the Project Name Release Document, as well as to discuss the finishing touches on Sprint 4. As the final meeting before Thanksgiving Break and the Sprint 4 demo, each team member made sure they knew what they were to finish up before the demo. 
 
 ## 11/30/2022 4:00 p.m.
 
