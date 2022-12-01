@@ -44,7 +44,7 @@ The team met to discuss the logistics of Sprint 4. The team talked about how to 
 
 ## 11/14/2022 6:00 p.m.
 
-The team met to continue work on Spring 4, working through the requirements. The backend worked on the database functionality regarding the new search and profile page system, while the frontend worked on the visuals for the search and profile pages. 
+The team met to continue work on Sprint 4, working through the requirements. The backend worked on the database functionality regarding the new search and profile page system, while the frontend worked on the visuals for the search and profile pages. 
 
 ## 11/22/2022 11:00 a.m.
 
