@@ -4,7 +4,7 @@ The team discussed the SRS sheet as well as the language and frameworks we will 
 
 ## 9/14/2022 5:00 p.m.
 
-The team decided on the name Bicker for our website. Team Bicker further discussed and finished the SRS document. The team discussed and decided on roles for each member for the project and talked about the final submission of materials for Sprint 1.
+The team decided on the name Bicker for our website. Team Bicker further discussed and finished the SRS document. The team discussed and decided on roles for each member of the project and talked about the final submission of materials for Sprint 1.
 
 ## 9/23/2022 6:00 p.m.
 
@@ -37,6 +37,14 @@ The team met and discussed current progress on requirements and user stories. Th
 ## 11/2/2022 4:45 p.m.
 
 The team met to record the final demo video and to get all of the documentation up to date on the GitHub page. The team worked to complete the software test plan document as well as the unit tests for each requirement.
+
+## 11/7/2022 6:00 p.m.
+
+The team met to discuss the logistics of Sprint 4. The team talked about how to implement the new search system. The team also talked about how to implement the profile page requirement. Lastly, we talked about the timeframe we were working with, and when certain things should be finished by. 
+
+## 11/14/2022 6:00 p.m.
+
+The team met to continue work on Spring 4, working through the requirements. The backend worked on the database functionality regarding the new search and profile page system, while the frontend worked on the visuals for the search and profile pages. 
 
 ## 11/22/2022 11:00 a.m.
 
